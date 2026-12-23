@@ -17,4 +17,4 @@ Manuell: Menü (Alt) → **Taskline → Nach Updates suchen …**
 Die Desktop-App ist ein Client. Sie braucht einen laufenden Taskline-Server.
 
 ---
-Alle Rechte vorbehalten. Weitergabe der Installationsdateien nur mit Erlaubnis.
+Alle Rechte vorbehalten, siehe [LICENSE](LICENSE). Weitergabe der Installationsdateien nur mit Erlaubnis.
